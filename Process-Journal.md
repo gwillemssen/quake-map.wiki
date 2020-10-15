@@ -3,3 +3,6 @@ I knew right away I wanted to do something with bridges over a lava pit. I like 
 
 # 10/7/2020
 Created the rough draft top-down drawing. It's very rough and not terribly detailed, but its enough to get me excited and able to visualize the level.
+
+# 10/14/2020
+Finished the first graybox draft. Long sightlines were an issue but I feel that I overcame that with walls and details. 
