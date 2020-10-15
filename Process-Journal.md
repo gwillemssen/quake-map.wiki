@@ -8,4 +8,4 @@ Created the rough draft top-down drawing. It's very rough and not terribly detai
 Finished the first graybox draft. Long sightlines were an issue but I feel that I overcame that with walls and details. 
 
 # 10/14/2020
-Uploaded video of me showing off the graybox.[Link.](https://www.youtube.com/watch?v=8l7ZTnLAUvo&feature=youtu.be)
+Uploaded video of me showing off the graybox. [Link.](https://www.youtube.com/watch?v=8l7ZTnLAUvo&feature=youtu.be)
