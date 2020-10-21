@@ -16,4 +16,5 @@ Feedback was mainly positive. There was a spot that could be easily camped that 
 # 10/21/2020
 ![Before.](https://cdn.discordapp.com/attachments/226159822041513984/768597907619315713/quakebefore.PNG)
 ![After.](https://cdn.discordapp.com/attachments/226159822041513984/768597901210419240/quakeafter.PNG)
+
 This was the camping spot that was an issue. Players could hide behind the window because it was too small to shoot through from the other side, but the player hiding could shoot at others. Now that it is larger there is no way to hide or camp there. The staircase is also open on both ends, making the spot open instead of closed. 
