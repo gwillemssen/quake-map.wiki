@@ -18,3 +18,9 @@ Feedback was mainly positive. There was a spot that could be easily camped that 
 ![After.](https://cdn.discordapp.com/attachments/226159822041513984/768597901210419240/quakeafter.PNG)
 
 This was the camping spot that was an issue. Players could hide behind the window because it was too small to shoot through from the other side, but the player hiding could shoot at others. Now that it is larger there is no way to hide or camp there. The staircase is also open on both ends, making the spot open instead of closed. 
+
+# 10/21/2020
+![Before](https://cdn.discordapp.com/attachments/226159822041513984/768597908907884564/quakebefore2.PNG)
+![After](https://cdn.discordapp.com/attachments/226159822041513984/768597905484939284/quakeafter2.PNG)
+
+Here I added a support beam for a floating walkway. Adds a bit of realism into the structure. 
