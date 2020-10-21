@@ -9,3 +9,11 @@ Finished the first graybox draft. Long sightlines were an issue but I feel that 
 
 # 10/14/2020
 Uploaded video of me showing off the graybox. [Link.](https://www.youtube.com/watch?v=8l7ZTnLAUvo&feature=youtu.be)
+
+# 10/21/2020
+Feedback was mainly positive. There was a spot that could be easily camped that I fixed, and I added weapon pickups and health boxes. Not enough spawn points was another issue which I fixed. 
+
+# 10/21/2020
+![Before.](https://cdn.discordapp.com/attachments/226159822041513984/768597907619315713/quakebefore.PNG)
+![After.](https://cdn.discordapp.com/attachments/226159822041513984/768597901210419240/quakeafter.PNG)
+This was the camping spot that was an issue. Players could hide behind the window because it was too small to shoot through from the other side, but the player hiding could shoot at others. Now that it is larger there is no way to hide or camp there. The staircase is also open on both ends, making the spot open instead of closed. 
