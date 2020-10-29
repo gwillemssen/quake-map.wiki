@@ -24,3 +24,12 @@ This was the camping spot that was an issue. Players could hide behind the windo
 ![After](https://cdn.discordapp.com/attachments/226159822041513984/768597905484939284/quakeafter2.PNG)
 
 Here I added a support beam for a floating walkway. Adds a bit of realism into the structure. 
+
+# 10/28/2020
+I textured an obelisk to look like a stained glass structure to fit the theme of a temple. This took some time to get all the textures just right, but I quite like the outcome. 
+
+![Obelisk](https://cdn.discordapp.com/attachments/294275204237230082/771209871432482826/unknown.png)
+
+# 10/28/2020
+Video showcasing the final level look! [(Link)](https://www.youtube.com/watch?v=6LkSBjldReQ&feature=youtu.be)
+I like this level a lot. I like the whole theme I chose and how it turned out. It worked really well with the whole aesthetic of Quake!
